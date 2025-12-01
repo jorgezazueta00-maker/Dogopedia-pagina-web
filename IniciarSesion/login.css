@@ -1,0 +1,339 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+body {
+  font-family: 'Lato';
+  background-color: #f5f5f5; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh; 
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 510px; 
+  min-height: 635px; 
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e0e0e0; 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05); 
+  overflow: hidden;
+  position: relative;
+}
+
+.hotdog-top {
+  display: none;
+  width: 200px;
+  margin: 20px auto 0 auto;
+}
+
+h1 {
+  color: #ff6b35; 
+  font-size: 2.5em;
+  margin-top: 45px;
+  margin-bottom: 40px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: -0.5px;
+  font-family: 'Chelsea Market', cursive;
+}
+
+.content-wrapper {
+  display: flex;
+  flex: 1;
+  padding: 0;
+  overflow: visible;
+}
+
+.left-section {
+  width: 42%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 0;
+  overflow: hidden;
+}
+
+.hotdog-img {
+  width: 400px;
+  height: auto;
+  margin-left: -200px;
+  margin-top: -135px;    
+}
+
+.right-section {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 40px 30px 0;
+  justify-content: center;
+}
+
+.form-container {
+  width: 100%;
+  max-width: 225px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 13px 15px;
+  border: none;
+  background: #f0f0f0;
+  border-radius: 4px;
+  font-size: 12.5px;
+  color: #333;
+  font-family: 'Lato', sans-serif;  
+}
+
+.input-field::placeholder {
+  color: #999;
+  font-size: 12.5px;
+  font-family: 'Lato', sans-serif;  
+}
+
+.input-field:focus {
+  outline: none;
+  background: #e8e8e8;
+}
+
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-container .input-field {
+  padding-right: 45px;
+}
+
+.eye-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  width: 20px;  
+  height: 20px; 
+  user-select: none;
+  opacity: 0.6; 
+}
+
+.eye-icon:hover {
+  opacity: 1; 
+}
+
+.forgot-password {
+  text-align: center;
+  font-size: 11.5px;
+  color: #777;
+  text-decoration: none;
+  margin-top: 10px;
+  display: block;
+  font-family: 'Lato', sans-serif;  
+}
+
+.forgot-password:hover {
+  color: #555;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 13px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background 0.2s;
+  font-family: 'Chelsea Market', cursive;  
+}
+
+.login-btn:hover {
+  background: #ff5722; 
+}
+
+.continue-text {
+  text-align: center;
+  color: #888;
+  font-size: 12px;
+  margin: 30px 0 18px 0;
+  font-family: 'Lato', sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.continue-text::before,
+.continue-text::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid black;
+  margin: 0 15px;
+}
+
+.social-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px; 
+  margin-bottom: 22px;
+}
+
+.social-btn {
+  width: 50px;
+  height: 50px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.social-btn:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border-color: #ccc;
+}
+
+.social-btn img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.create-account {
+  text-align: center;
+  font-size: 11.5px;
+  color: #777;
+  margin-top: 8px;
+  font-family: 'Lato', sans-serif;  
+}
+
+.create-account a {
+  color: #00bcd4; 
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.create-account a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .container {
+    max-width: 100%;
+    min-height: auto;
+    border: none;
+    box-shadow: none;
+  }
+
+  .content-wrapper {
+    flex-direction: column; 
+    align-items: center;
+    padding: 20px;
+  }
+
+  .left-section {
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .hotdog-img {
+    width: 250px;
+    margin: 0;
+  }
+
+  .right-section {
+    width: 100%;
+    padding: 0;
+  }
+
+  .form-container {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .login-btn {
+    font-size: 16px;
+    padding: 15px;
+  }
+
+  .social-buttons {
+    gap: 20px;
+  }
+
+  .social-btn {
+    width: 45px;
+    height: 45px;
+  }
+
+  h1 {
+    font-size: 2em;
+    margin-top: 25px;
+    margin-bottom: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .left-section {
+    display: none;
+  }
+
+  .hotdog-top {
+    display: block;
+    width: 120px;
+    margin-top: 10px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+    margin-top: 10px;
+  }
+
+  .login-btn {
+    width: 70%;
+    padding: 10px;
+    font-size: 14px;
+    display: block;
+    margin: 20px auto 0 auto;
+  }
+
+  .social-buttons {
+    gap: 40px;
+    margin-bottom: 35px;
+  }
+
+  .social-btn {
+    width: 55px;
+    height: 55px;
+  }
+
+  .input-field {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .continue-text {
+    font-size: 11px;
+    flex-direction: row;
+  }
+
+  .create-account {
+    font-size: 11px;
+  }
+}
